@@ -1,0 +1,13 @@
+# Install the CUDA build of torch first (Windows, NVIDIA driver with CUDA 13.4+):
+#   .venv\Scripts\python -m pip install torch==2.15.0 torchvision --index-url https://download.pytorch.org/whl/cu134
+# then:
+#   .venv\Scripts\python -m pip install -r requirements.txt
+docling==2.156.0
+docling-core==2.109.0
+docling-ibm-models==4.0.5
+transformers==5.25.1
+accelerate==1.16.0
+pypdfium2==5.15.2
+pillow==13.0.0
+pandas==3.1.2
+pdfplumber==0.11.11
